@@ -8,7 +8,7 @@ fn main() {
 fn run_day(day: Option<usize>, input_file: Option<&str>) {
     let mut solutions: IndexMap<usize, &dyn Fn(&str, bool)> = IndexMap::new();
     solutions.insert(1, &ac2026::day01::run);
-    // solutions.insert(2, &ac2026::day02::run);
+    solutions.insert(2, &ac2026::day02::run);
     // solutions.insert(3, &ac2026::day03::run);
     // solutions.insert(4, &ac2026::day04::run);
     // solutions.insert(5, &ac2026::day05::run);
