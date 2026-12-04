@@ -10,7 +10,7 @@ fn run_day(day: Option<usize>, input_file: Option<&str>) {
     solutions.insert(1, &ac2026::day01::run);
     solutions.insert(2, &ac2026::day02::run);
     solutions.insert(3, &ac2026::day03::run);
-    // solutions.insert(4, &ac2026::day04::run);
+    solutions.insert(4, &ac2026::day04::run);
     // solutions.insert(5, &ac2026::day05::run);
     // solutions.insert(6, &ac2026::day06::run);
     // solutions.insert(7, &ac2026::day07::run);
