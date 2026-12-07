@@ -6,3 +6,5 @@ edition = "2024"
 [dependencies]
 indexmap = "2.1.0"
 grid = "1.0.1"
+regex = "1.13.2"
+itertools = "0.15.0"
